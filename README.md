@@ -11,5 +11,3 @@ The player needs to find a key and escape the room.
 2. Open the project folder in VS Code.
 3. Open the terminal.
 4. Run this command:
-
-python main.py
