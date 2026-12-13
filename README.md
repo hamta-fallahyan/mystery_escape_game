@@ -26,6 +26,15 @@ Mystery Escape Game is a simple text-based adventure game developed using Python
 - Door unlocking and escape
 - Score system to track player points
 
+
+## Projects
+
+### Mystery Escape Game
+A Python text-based adventure game.
+
+- Features: Hint System, Score System
+- Version: v1.1.0
+- [View Repository](https://github.com/hamta-fallahyan/mystery_escape_game)
 ## Version
 Current version: v1.1.0
 ```bash
