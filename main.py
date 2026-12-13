@@ -1,4 +1,3 @@
-
 def show_intro():
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
@@ -11,6 +10,7 @@ def show_intro():
 
 def play_room():
     has_key = False
+    score = 0
 
     while True:
         print()
@@ -43,6 +43,9 @@ def play_room():
                 print()
                 print("You found a small key!")
                 has_key = True
+                score = score + 10
+                print("You earned 10 points!")
+                
 
         elif choice == "3":
             print()
@@ -54,12 +57,11 @@ def play_room():
                 print("Hint: You already have the key!")
                 print("Try opening the door.")
             else:
-                print("Hint: Look under the table.")    
+                print("Hint: Look under the table.")
 
         else:
             print()
-            print("Game over!")
-            return
+            print("Wrong choice! Try again.")
 
 
 def main():
