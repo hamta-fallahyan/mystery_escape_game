@@ -18,6 +18,16 @@ Mystery Escape Game is a simple text-based adventure game developed using Python
 4. Open the terminal.
 5. Run the following command:
 
+
+## Features
+- Interactive text-based gameplay
+- Hidden key discovery
+- Hint system
+- Door unlocking and escape
+- Score system to track player points
+
+## Version
+Current version: v1.1.0
 ```bash
 python main.py
 ```
